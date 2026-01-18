@@ -1,0 +1,11 @@
+name: Example
+version: "0.1.0"
+main: me.initialist.example.Example
+api-version: "1.21.8"
+author: Initialist
+description: Lorem ipsum dolor sit amet
+
+permissions:
+  example.reload:
+    description: Allows use of /example reload
+    default: op
